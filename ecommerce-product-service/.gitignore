@@ -1,0 +1,58 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.iml
+.DS_Store
+
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+
+# Gradle
+build/
+.gradle/
+
+# Spring Boot
+application-*.properties
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.h2.db
+
+# Node
+node_modules/
+npm-debug.log
+
+# Docker
+.docker/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+*.class
+*.o
+*.so
+
+# IDE specific
+.classpath
+.project
+.settings/
+bin/
